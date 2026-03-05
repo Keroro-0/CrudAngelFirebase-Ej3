@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1068161936980",
+    "firebase_url": "https://my-crud-angel-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "my-crud-angel",
+    "storage_bucket": "my-crud-angel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068161936980:android:98bc5bba479059c3b187c1",
+        "android_client_info": {
+          "package_name": "com.example.crudangelfirebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1068161936980-eoq7lfl6j4bqhiljbvap8v91sd1ncvcq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.crudangelfirebase",
+            "certificate_hash": "38007a3d8ceccbed2884b2c4da45314526a859af"
+          }
+        },
+        {
+          "client_id": "1068161936980-ehcbcs8pi8bprfpua74rrpabkco8sj43.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfAZheqkDpXCL9Z-gh76H-jZgIApyoxLQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1068161936980-ehcbcs8pi8bprfpua74rrpabkco8sj43.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
